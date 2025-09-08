@@ -1,0 +1,21 @@
+export const user_data=[{
+    name:"pratham",
+    age:23
+},
+{
+    name:"rahul",
+    age:24
+},
+{
+    name:"sachin",
+    age:25
+},{
+    name:"saurav",
+    age:26
+},{
+    name:"rohit",
+    age:27
+},{
+    name:"virat",
+    age:28
+}]
